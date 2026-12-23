@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "Crossline Practice",
+  "Description": "Optional local practice commands for the two Transfer07 sites.",
+  "Category": "Game Features",
+  "CanContainContent": true,
+  "EnabledByDefault": false,
+  "ExplicitlyLoaded": true,
+  "BuiltInInitialFeatureState": "Installed",
+  "Plugins": [{ "Name": "GameFeatures", "Enabled": true }]
+}
